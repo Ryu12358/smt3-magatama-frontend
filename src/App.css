@@ -1,0 +1,132 @@
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px 20px 20px;
+    height: 40px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.4),
+        rgba(0, 0, 0, 0)
+    );
+}
+
+.title {
+    font-weight: normal;
+    font-style: italic;
+    font-size: 4em;
+}
+
+#navbar > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.groupers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 2em;
+
+    margin: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 50px;
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+
+.groupers > select {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: black;
+
+    font-family: 'BirchRegular', sans-serif;
+    font-size: 0.6em;
+}
+
+.pager {
+    padding: 5px;
+    gap: 15px;
+    font-size: 4em;
+    height: 65px;
+
+
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+
+.pager > p {
+    align-content: center;
+    width: 50px;
+}
+
+.pager > button {
+    font-size: 0.3em;
+    border-radius: 50%;
+}
+
+#content {
+    display: flex;
+    align-items: center;
+}
+
+#list {
+    font-weight: normal;
+    font-size: 2.8em;
+    width: 600px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 0.5px;
+    padding-bottom: 0.5px;
+}
+
+.list_item {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.list_item:hover {
+    text-decoration: underline;
+}
+
+#textbox {
+    display: flex;
+    flex-direction: column;
+    
+    width: 650px;
+    height: 500px;
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 10px;
+    font-weight: normal;
+    font-size: 4em;
+}
+
+.info {
+    display: flex;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 20px;
+    align-items: flex-start;
+    font-size: 2em;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.stats {
+    flex: 0 0 auto;
+}
+
+.affinities {
+    flex: 1;
+}

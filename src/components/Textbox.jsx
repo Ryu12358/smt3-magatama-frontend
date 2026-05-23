@@ -3,8 +3,13 @@ import StatTable from "./StatTable";
 export default function Textbox({magatama}) {
     if (!magatama) return (
         <>
-            <h2>You haven't selected a magatama.</h2>
-            <p>Select a magatama to view its details.</p>
+            <div id="textbox">
+                <h2 className="subtitle">You haven't selected a magatama.</h2>
+                <div className="info">
+                    <p>Select a magatama to view its details.</p>
+                </div>
+            </div>
+            
         </>
     )
     
@@ -64,16 +69,23 @@ export default function Textbox({magatama}) {
     
     return (
         <>
-            <h2>{magatama.name}</h2>
-            
             <div id="textbox">
-                <StatTable stats={magatama.stats}/>
-                <p>Skills: {skillsString}.</p>
-                {weak !== "" && <p>Weak: {weak.slice(0, -1)}</p>}
-                {strong !== "" && <p>Strong: {strong.slice(0, -1)}</p>}
-                {nullify !== "" && <p>Null: {nullify.slice(0, -1)}</p>}
-                {repel !== "" && <p>Repel: {repel.slice(0, -1)}</p>}
-                {drain !== "" && <p>Drain: {drain.slice(0, -1)}</p>}
+                <h2 className="subtitle">{magatama.name}:</h2>
+                
+                <div className="info">
+                    <div className="stats">
+                        <StatTable stats={magatama.stats}/>
+                    </div>
+
+                    <div className="affinities">
+                        <p>Skills: {skillsString}.</p>
+                        {weak !== "" && <p>Weak: {weak.slice(0, -1)}</p>}
+                        {strong !== "" && <p>Strong: {strong.slice(0, -1)}</p>}
+                        {nullify !== "" && <p>Null: {nullify.slice(0, -1)}</p>}
+                        {repel !== "" && <p>Repel: {repel.slice(0, -1)}</p>}
+                        {drain !== "" && <p>Drain: {drain.slice(0, -1)}</p>}
+                    </div>
+                </div>
             </div>
         </>
     )

@@ -52,8 +52,8 @@ export default function Index(){
 
     return (
         <>
-            <div>
-                <h1>Magatamas</h1>
+            <div id="navbar">
+                <h1 className="title">Magatamas</h1>
                 <Navbar
                     order={order}
                     setOrder={setOrder}
@@ -65,11 +65,14 @@ export default function Index(){
                 />
             </div>
 
-            {paginatedMagatamas.map((magatama, index) => (
-                <MagatamaList key={index} magatama={magatama} setCurrent={setCurrent} />
-            ))}
-
-            <Textbox magatama={magatamaCurrent} />
+            <div id="content">
+                <div id="list">
+                    {paginatedMagatamas.map((magatama, index) => (
+                        <MagatamaList key={index} magatama={magatama} setCurrent={setCurrent} />
+                    ))}
+                </div>
+                <Textbox magatama={magatamaCurrent} />
+            </div>
         </>
     );
 }

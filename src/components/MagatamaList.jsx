@@ -5,7 +5,7 @@ export default function MagatamaList({magatama, setCurrent}) {
     
     return (
         <>
-            <p id="list" onClick={onClick}>
+            <p className="list_item" onClick={onClick}>
                 {magatama.name} - Level: {magatama.lvl} - {magatama.prereq}
             </p>
         </>

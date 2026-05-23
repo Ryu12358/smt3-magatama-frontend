@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'BirchRegular';
+    src: url('./assets/Birch Regular.otf') format('opentype');;
+}
+
+body {
+    background-image: url('./assets/background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    font-family: 'BirchRegular', sans-serif;
+    text-shadow: 7px 7px 4px rgba(0, 0, 0, 0.5);
+
+    color: white;
+}
